@@ -1,6 +1,6 @@
 # Lab. 7 – memoizacja, zasięgi nazw i MRO
 
-Pliki początkowe zadań. Uzupełniamy pliki `zadanien.py`; nazw funkcji, klas i metod oraz plików z katalogów `tests` nie zmieniamy.
+Pliki początkowe zadań. Uzupełniamy pliki `zadanie1.py`, `zadanie2.py`, `zadanie3.py` i `zadanie4.py`; nazw funkcji, klas i metod oraz plików z katalogów `tests` nie zmieniamy.
 
 | Zadanie | Plik | Temat |
 |---|---|---|
